@@ -1,0 +1,7 @@
+﻿google-genai
+chromadb
+streamlit
+pydantic
+pypdf
+python-dotenv
+pytest

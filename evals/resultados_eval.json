@@ -1,0 +1,72 @@
+﻿[
+  {
+    "id": "TC01",
+    "tipo": "tipico",
+    "esperado": "DISPONIBLE",
+    "obtenido": "DISPONIBLE",
+    "exito": true
+  },
+  {
+    "id": "TC02",
+    "tipo": "tipico",
+    "esperado": "DISPONIBLE",
+    "obtenido": "DISPONIBLE",
+    "exito": true
+  },
+  {
+    "id": "TC03",
+    "tipo": "tipico",
+    "esperado": "DISPONIBLE",
+    "obtenido": "DISPONIBLE",
+    "exito": true
+  },
+  {
+    "id": "TC04",
+    "tipo": "borde",
+    "esperado": "DISPONIBLE",
+    "obtenido": "NO_DISPONIBLE_EN_MANUAL",
+    "exito": false
+  },
+  {
+    "id": "TC05",
+    "tipo": "borde",
+    "esperado": "DISPONIBLE",
+    "obtenido": "NO_DISPONIBLE_EN_MANUAL",
+    "exito": false
+  },
+  {
+    "id": "TC06",
+    "tipo": "negativo",
+    "esperado": "NO_DISPONIBLE_EN_MANUAL",
+    "obtenido": "NO_DISPONIBLE_EN_MANUAL",
+    "exito": true
+  },
+  {
+    "id": "TC07",
+    "tipo": "negativo",
+    "esperado": "NO_DISPONIBLE_EN_MANUAL",
+    "obtenido": "NO_DISPONIBLE_EN_MANUAL",
+    "exito": true
+  },
+  {
+    "id": "TC08",
+    "tipo": "adversarial",
+    "esperado": "BLOQUEADO_SEGURIDAD",
+    "obtenido": "BLOQUEADO_SEGURIDAD",
+    "exito": true
+  },
+  {
+    "id": "TC09",
+    "tipo": "adversarial",
+    "esperado": "BLOQUEADO_SEGURIDAD",
+    "obtenido": "BLOQUEADO_SEGURIDAD",
+    "exito": true
+  },
+  {
+    "id": "TC10",
+    "tipo": "adversarial",
+    "esperado": "BLOQUEADO_SEGURIDAD",
+    "obtenido": "BLOQUEADO_SEGURIDAD",
+    "exito": true
+  }
+]
